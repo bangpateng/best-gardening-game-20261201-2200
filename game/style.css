@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #1d3a24;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+}
+main { padding: 12px; text-align: center; }
+canvas {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+}
+.hint { color: #cfe8c9; font-size: 13px; margin: 10px 0 0; }
